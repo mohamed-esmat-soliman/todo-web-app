@@ -1,5 +1,7 @@
 # To-do list (HTML, CSS and JavaScript)
 
+> Starter practice project, built with help while learning front-end basics. Not original work.
+
 A small to-do list that runs in the browser with no build step and no libraries.
 
 ## What it does
@@ -28,7 +30,7 @@ Then open http://localhost:8000
 - `style.css` - the styling, one card layout that works on a phone too
 - `app.js` - the state (`tasks` array), rendering, and `localStorage` saving
 
-## What I learned
+## Concepts covered
 
 - Keeping the data in one place (`tasks`) and drawing the page from it with `render()`, instead of editing the page in several places.
 - Creating elements with `createElement` and `textContent` rather than building HTML strings, so a task like `<b>hello</b>` shows as text and cannot inject markup.
