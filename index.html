@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-do list</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>To-do list</h1>
+
+      <form id="new-task-form" class="new-task">
+        <label class="visually-hidden" for="new-task">New task</label>
+        <input
+          id="new-task"
+          name="new-task"
+          type="text"
+          placeholder="What needs doing?"
+          autocomplete="off"
+          maxlength="120"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button class="filter is-active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="active">Active</button>
+        <button class="filter" type="button" data-filter="done">Done</button>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty" hidden>No tasks to show.</p>
+
+      <footer class="footer">
+        <span id="counter">0 of 0 done</span>
+        <button id="clear-done" class="link-button" type="button">Clear done</button>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
