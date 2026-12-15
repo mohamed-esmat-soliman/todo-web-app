@@ -5,6 +5,8 @@
 A small to-do list that runs in the browser with no build step and no libraries: plain HTML, CSS and
 JavaScript, with the tasks saved in `localStorage`.
 
+**Live demo:** https://mohamed-esmat-soliman.github.io/todo-web-app/
+
 ## How to run
 
 Open `index.html` in a browser. That is all.
